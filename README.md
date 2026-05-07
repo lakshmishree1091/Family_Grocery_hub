@@ -18,6 +18,14 @@ A Python-based meal management system built on **Ubuntu Linux** for the BeCode C
    streamlit run app.py
    ```
 
+   ## Technical Evolution
+This project evolved through several stages to demonstrate different Python & Linux competencies:
+* **Terminal Phase**: Created a CLI-based list using basic Python `input()` and `print()`.
+* **Web Phase**: Integrated **Streamlit** to create a visual user interface.
+* **Storage Phase (`os`)**: Implemented data persistence using the `os` module to manage file paths.
+* **Maintenance Phase (`shutil`)**: Used `shutil` for high-level file operations and creating backups.
+
+
 ##  Cybersecurity Highlights
 - **Principle of Least Privilege**: Used a virtual environment to isolate project dependencies.
 - **Data Integrity**: Implemented persistent storage using CSV files on Linux.
